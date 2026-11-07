@@ -1,7 +1,8 @@
 Collection: TSPLIB95
-Original files: burma14.tsp, ulysses16.tsp, gr17.tsp
+Original files: burma14.tsp, ulysses16.tsp, gr17.tsp, eil51.tsp, kroA200.tsp
 Download mirror: https://github.com/mastqe/tsplib
 Reference: https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/
 Optima: https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html
-burma14 = 3323; ulysses16 = 6859; gr17 = 2085
+burma14 = 3323; ulysses16 = 6859; gr17 = 2085; eil51 = 426; kroA200 = 29368
 Date: 2026-11-07
+The complete source instances are unchanged. Reference optima evaluate results; they are not passed to the search as incumbent solutions.
