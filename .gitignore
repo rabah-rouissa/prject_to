@@ -1,0 +1,7 @@
+.venv/
+.work/
+.ipynb_checkpoints/
+__pycache__/
+
+# Temporary Office files
+~$*

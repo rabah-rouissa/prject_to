@@ -1,0 +1,5 @@
+Source: https://github.com/MuhammedSehab/GA-for-Itinerary-Planning
+Folder: Turism_Istanbul
+Commit: 7cd096d5987e1eab27ca5042ce516ef47ad0253d
+Downloaded: 2026-11-07
+Original MATLAB dataset files; unchanged.

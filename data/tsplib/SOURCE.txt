@@ -1,0 +1,7 @@
+Collection: TSPLIB95
+Original files: burma14.tsp, ulysses16.tsp, gr17.tsp
+Download mirror: https://github.com/mastqe/tsplib
+Reference: https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/
+Optima: https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html
+burma14 = 3323; ulysses16 = 6859; gr17 = 2085
+Date: 2026-11-07

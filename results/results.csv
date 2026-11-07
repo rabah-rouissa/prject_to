@@ -1,0 +1,5 @@
+﻿instance,n,cost,unit,cpu_seconds,generated_nodes,pruned_nodes,status,route,reference
+burma14,14,3323.0,TSPLIB unit,0.484375,29081,25266,OPTIMAL,"[1, 2, 14, 3, 4, 5, 6, 12, 7, 13, 8, 11, 9, 10, 1]",3323
+ulysses16,16,6859.0,TSPLIB unit,11.734375,1251958,1086644,OPTIMAL,"[1, 8, 4, 2, 3, 16, 10, 9, 11, 5, 15, 6, 7, 12, 13, 14, 1]",6859
+gr17,17,2085.0,TSPLIB unit,5.5625,341147,304669,OPTIMAL,"[1, 4, 13, 7, 8, 6, 17, 14, 15, 3, 11, 10, 2, 5, 9, 12, 16, 1]",2085
+istanbul12,12,136.0,km,0.625,85422,67911,OPTIMAL,"[1, 2, 3, 4, 6, 12, 10, 9, 7, 11, 8, 5, 1]",
