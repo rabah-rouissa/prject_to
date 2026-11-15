@@ -19,3 +19,9 @@ The original four exact-method checks run without a time limit. The TP2 comparis
 The original exact results are in `results/results.csv` and `results/results.json`. The 12 comparison rows, including tours, costs, elapsed time, CPU time and statuses, are in `results/comparison_results.csv` and `results/comparison_results.json`. All outputs are already saved in the notebook. Running everything takes a few minutes; rerunning replaces measurements and can change time-limited results. The report describes the saved execution.
 
 The project concerns one guide and a closed tour. Istanbul data are preserved as published, including asymmetric distances and off-diagonal zeros. We reuse the data without reproducing the source article's genetic algorithm or combined objective.
+
+## Lab update 15 November 2026
+
+`Projet_TSP_Branch_and_Bound - Kopie.ipynb` is the executed lab copy. It compares Branch and Bound, Nearest Neighbour, NN + 2-opt and random tour sampling on the same four instances. Random sampling evaluates 1,000 tours per instance with seed 42. Step 8 contains the lab conclusion.
+
+Open this copy from the project folder or its parent and run the cells in order. It saves its outputs separately in `results_random_copy/`, including the 16-row comparison and execution settings. All code cells have saved outputs and passed their checks. The existing Word report covers the earlier three-method comparison.
