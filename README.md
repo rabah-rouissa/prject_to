@@ -24,4 +24,10 @@ The project concerns one guide and a closed tour. Istanbul data are preserved as
 
 `Projet_TSP_Branch_and_Bound - Kopie.ipynb` is the executed lab copy. It compares Branch and Bound, Nearest Neighbour, NN + 2-opt and random tour sampling on the same four instances. Random sampling evaluates 1,000 tours per instance with seed 42. Step 8 contains the lab conclusion.
 
-Open this copy from the project folder or its parent and run the cells in order. It saves its outputs separately in `results_random_copy/`, including the 16-row comparison and execution settings. All code cells have saved outputs and passed their checks. The existing Word report covers the earlier three-method comparison.
+Open this copy from the project folder or its parent and run the cells in order. It saves its outputs separately in `results_random_copy/`, including the 16-row comparison and execution settings. All code cells have saved outputs and passed their checks. The Word report retains the earlier three-method study and adds a dated lab section with random sampling, the four-method results and the conclusion.
+
+## Required metaheuristic
+
+Section 9 of `Projet_TSP_Branch_and_Bound - Kopie.ipynb` applies simulated annealing (recuit simule) from Chapter 6, section 3.3, pages 6-7. It uses random initial tours, random segment reversals, Metropolis acceptance and geometric cooling. Five seeds (42-46) each propose 50,000 moves per instance. All 20 runs and checks have saved outputs. The report includes the implementation, measured results and final conclusion.
+
+Detailed results and parameters are in `results_random_copy/simulated_annealing_runs.json` and `.csv`; aggregates are in `simulated_annealing_summary.json` and `.csv`. `simulated_annealing_environment.json` records the configuration. Random tour sampling is retained as a baseline; it is not the required metaheuristic. The five-run best and mean are reported separately from the single-run baseline results.
