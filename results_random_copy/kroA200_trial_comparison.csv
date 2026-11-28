@@ -1,0 +1,13 @@
+﻿order,method,cost,elapsed_seconds,budget,note,gap_units,gap_percent
+1,Branch and Bound,34270,60.879,60 s CPU; TIME_LIMIT,Meilleur faisable avant interruption,4902,16.69163715608826
+2,NN + 2-opt,29668,0.62,1 exécution,Référence initiale des heuristiques,300,1.0215200217924272
+3,Recherche itérée + 2-opt,29599,67.141,3 graines; meilleur sur 3,Moyenne 29635.3; pire 29668,231,0.7865704167801689
+4,Or-opt + 2-opt,29637,1.687,Descente locale,Essai alternatif; meilleur global reste 29599,269,0.9159629528738763
+5,Double pont + Or-opt,29589,6.608,40 perturbations,Nouveau meilleur,221,0.752519749387088
+6,VNS double pont + Or-opt,29512,257.339,2 500 perturbations,Nouveau meilleur,144,0.49032961046036505
+7,Perturbation 8 segments + Or-opt,29451,96.539,600 perturbations,Nouveau meilleur,83,0.28262053936257153
+8,Recherche tabou 2-opt,29451,31.489,20 000 mouvements,Aucun gain supplémentaire,83,0.28262053936257153
+9,OR-Tools GLS,29590,120.001,120 s; départ automatique,N’améliore pas 29451,222,0.7559248161263961
+10,OR-Tools GLS avec départ 29451,29451,180.002,180 s,Conserve le départ,83,0.28262053936257153
+11,Modèle exact MILP + MTZ,,183.399,180 s limite,Aucune tournée faisable retournée,,
+12,LKH-3 (elkai),29368,4.811863799997809,10 runs,"BKS atteint; heuristique, sans preuve",0,0.0

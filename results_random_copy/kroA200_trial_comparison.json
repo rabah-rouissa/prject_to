@@ -1,0 +1,126 @@
+{
+  "instance": "kroA200",
+  "bks": 29368,
+  "trials": [
+    {
+      "order": 1,
+      "method": "Branch and Bound",
+      "cost": 34270,
+      "elapsed_seconds": 60.879,
+      "budget": "60 s CPU; TIME_LIMIT",
+      "note": "Meilleur faisable avant interruption",
+      "gap_units": 4902,
+      "gap_percent": 16.69163715608826
+    },
+    {
+      "order": 2,
+      "method": "NN + 2-opt",
+      "cost": 29668,
+      "elapsed_seconds": 0.62,
+      "budget": "1 exécution",
+      "note": "Référence initiale des heuristiques",
+      "gap_units": 300,
+      "gap_percent": 1.0215200217924272
+    },
+    {
+      "order": 3,
+      "method": "Recherche itérée + 2-opt",
+      "cost": 29599,
+      "elapsed_seconds": 67.141,
+      "budget": "3 graines; meilleur sur 3",
+      "note": "Moyenne 29635.3; pire 29668",
+      "gap_units": 231,
+      "gap_percent": 0.7865704167801689
+    },
+    {
+      "order": 4,
+      "method": "Or-opt + 2-opt",
+      "cost": 29637,
+      "elapsed_seconds": 1.687,
+      "budget": "Descente locale",
+      "note": "Essai alternatif; meilleur global reste 29599",
+      "gap_units": 269,
+      "gap_percent": 0.9159629528738763
+    },
+    {
+      "order": 5,
+      "method": "Double pont + Or-opt",
+      "cost": 29589,
+      "elapsed_seconds": 6.608,
+      "budget": "40 perturbations",
+      "note": "Nouveau meilleur",
+      "gap_units": 221,
+      "gap_percent": 0.752519749387088
+    },
+    {
+      "order": 6,
+      "method": "VNS double pont + Or-opt",
+      "cost": 29512,
+      "elapsed_seconds": 257.339,
+      "budget": "2 500 perturbations",
+      "note": "Nouveau meilleur",
+      "gap_units": 144,
+      "gap_percent": 0.49032961046036505
+    },
+    {
+      "order": 7,
+      "method": "Perturbation 8 segments + Or-opt",
+      "cost": 29451,
+      "elapsed_seconds": 96.539,
+      "budget": "600 perturbations",
+      "note": "Nouveau meilleur",
+      "gap_units": 83,
+      "gap_percent": 0.28262053936257153
+    },
+    {
+      "order": 8,
+      "method": "Recherche tabou 2-opt",
+      "cost": 29451,
+      "elapsed_seconds": 31.489,
+      "budget": "20 000 mouvements",
+      "note": "Aucun gain supplémentaire",
+      "gap_units": 83,
+      "gap_percent": 0.28262053936257153
+    },
+    {
+      "order": 9,
+      "method": "OR-Tools GLS",
+      "cost": 29590,
+      "elapsed_seconds": 120.001,
+      "budget": "120 s; départ automatique",
+      "note": "N’améliore pas 29451",
+      "gap_units": 222,
+      "gap_percent": 0.7559248161263961
+    },
+    {
+      "order": 10,
+      "method": "OR-Tools GLS avec départ 29451",
+      "cost": 29451,
+      "elapsed_seconds": 180.002,
+      "budget": "180 s",
+      "note": "Conserve le départ",
+      "gap_units": 83,
+      "gap_percent": 0.28262053936257153
+    },
+    {
+      "order": 11,
+      "method": "Modèle exact MILP + MTZ",
+      "cost": null,
+      "elapsed_seconds": 183.399,
+      "budget": "180 s limite",
+      "note": "Aucune tournée faisable retournée",
+      "gap_units": null,
+      "gap_percent": null
+    },
+    {
+      "order": 12,
+      "method": "LKH-3 (elkai)",
+      "cost": 29368,
+      "elapsed_seconds": 4.811863799997809,
+      "budget": "10 runs",
+      "note": "BKS atteint; heuristique, sans preuve",
+      "gap_units": 0,
+      "gap_percent": 0.0
+    }
+  ]
+}

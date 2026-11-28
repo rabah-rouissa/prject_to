@@ -1,0 +1,14 @@
+{
+  "instance": "kroA200",
+  "runs": 3,
+  "reference_bks": 29368,
+  "baseline_nn_2opt_cost": 29668,
+  "best_cost": 29599,
+  "mean_cost": 29635.333333333332,
+  "worst_cost": 29668,
+  "best_gap_percent": 0.7865704167801689,
+  "mean_gap_percent": 0.9102878416416962,
+  "mean_elapsed_seconds": 22.38019386666656,
+  "total_elapsed_seconds": 67.14058159999968,
+  "mean_improvement_over_nn_2opt": 32.666666666666664
+}

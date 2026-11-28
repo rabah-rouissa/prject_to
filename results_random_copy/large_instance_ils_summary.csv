@@ -1,0 +1,2 @@
+﻿instance,runs,reference_bks,baseline_nn_2opt_cost,best_cost,mean_cost,worst_cost,best_gap_percent,mean_gap_percent,mean_elapsed_seconds,total_elapsed_seconds,mean_improvement_over_nn_2opt
+kroA200,3,29368,29668,29599,29635.333333333332,29668,0.7865704167801689,0.9102878416416962,22.38019386666656,67.14058159999968,32.666666666666664
