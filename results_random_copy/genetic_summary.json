@@ -1,8 +1,8 @@
 [
   {
-    "selection": "elitiste",
+    "selection": "elitist",
     "crossover_points": 1,
-    "replacement": "elitiste",
+    "replacement": "elitist",
     "mean_gap_percent": 61.55334166080382,
     "worst_gap_percent": 70.35208390084446,
     "best_kroA200": 45875,
@@ -10,9 +10,9 @@
     "mean_wall_seconds": 0.27771850999997694
   },
   {
-    "selection": "tournoi",
+    "selection": "tournament",
     "crossover_points": 1,
-    "replacement": "elitiste",
+    "replacement": "elitist",
     "mean_gap_percent": 64.22616469708053,
     "worst_gap_percent": 69.70171615363661,
     "best_kroA200": 47389,
@@ -20,9 +20,9 @@
     "mean_wall_seconds": 0.33101127999980234
   },
   {
-    "selection": "tournoi",
+    "selection": "tournament",
     "crossover_points": 1,
-    "replacement": "stationnaire",
+    "replacement": "steady-state",
     "mean_gap_percent": 65.80985702703474,
     "worst_gap_percent": 76.304140561155,
     "best_kroA200": 46151,
@@ -30,9 +30,9 @@
     "mean_wall_seconds": 0.3702495099998487
   },
   {
-    "selection": "elitiste",
+    "selection": "elitist",
     "crossover_points": 2,
-    "replacement": "stationnaire",
+    "replacement": "steady-state",
     "mean_gap_percent": 66.58378519225602,
     "worst_gap_percent": 76.81489282195876,
     "best_kroA200": 46325,
@@ -40,9 +40,9 @@
     "mean_wall_seconds": 0.3537561299999652
   },
   {
-    "selection": "elitiste",
+    "selection": "elitist",
     "crossover_points": 1,
-    "replacement": "stationnaire",
+    "replacement": "steady-state",
     "mean_gap_percent": 68.0464691749396,
     "worst_gap_percent": 72.6874341814723,
     "best_kroA200": 47605,
@@ -50,9 +50,9 @@
     "mean_wall_seconds": 0.3003963699999076
   },
   {
-    "selection": "elitiste",
+    "selection": "elitist",
     "crossover_points": 2,
-    "replacement": "elitiste",
+    "replacement": "elitist",
     "mean_gap_percent": 68.1878542734986,
     "worst_gap_percent": 74.60841732497957,
     "best_kroA200": 48174,
@@ -60,9 +60,9 @@
     "mean_wall_seconds": 0.30490491000018666
   },
   {
-    "selection": "tournoi",
+    "selection": "tournament",
     "crossover_points": 2,
-    "replacement": "stationnaire",
+    "replacement": "steady-state",
     "mean_gap_percent": 69.09754462542563,
     "worst_gap_percent": 76.81489282195876,
     "best_kroA200": 47787,
@@ -70,9 +70,9 @@
     "mean_wall_seconds": 0.4063820299999861
   },
   {
-    "selection": "tournoi",
+    "selection": "tournament",
     "crossover_points": 2,
-    "replacement": "elitiste",
+    "replacement": "elitist",
     "mean_gap_percent": 70.33750711053631,
     "worst_gap_percent": 76.55331725379624,
     "best_kroA200": 48977,
