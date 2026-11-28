@@ -1,0 +1,50 @@
+[
+  {
+    "instance": "kroA200",
+    "factor": "selection",
+    "option": "Elitist",
+    "runs": 12,
+    "mean_gap_percent": 10.453554889675837,
+    "best_gap_percent": 6.132525197493871
+  },
+  {
+    "instance": "kroA200",
+    "factor": "selection",
+    "option": "Tournament",
+    "runs": 12,
+    "mean_gap_percent": 11.435632888404612,
+    "best_gap_percent": 8.172160174339417
+  },
+  {
+    "instance": "kroA200",
+    "factor": "crossover",
+    "option": "One-point",
+    "runs": 12,
+    "mean_gap_percent": 10.030759102878417,
+    "best_gap_percent": 6.132525197493871
+  },
+  {
+    "instance": "kroA200",
+    "factor": "crossover",
+    "option": "Two-point",
+    "runs": 12,
+    "mean_gap_percent": 11.858428675202035,
+    "best_gap_percent": 9.244756197221465
+  },
+  {
+    "instance": "kroA200",
+    "factor": "replacement",
+    "option": "Elitist",
+    "runs": 12,
+    "mean_gap_percent": 11.083492236447833,
+    "best_gap_percent": 8.172160174339417
+  },
+  {
+    "instance": "kroA200",
+    "factor": "replacement",
+    "option": "Stationary",
+    "runs": 12,
+    "mean_gap_percent": 10.805695541632616,
+    "best_gap_percent": 6.132525197493871
+  }
+]

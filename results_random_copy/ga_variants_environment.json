@@ -1,0 +1,19 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "population": 100,
+  "evaluations_per_run": 500000,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "p_crossover": 0.9,
+  "p_mutation": 0.3,
+  "tournament_size": 3,
+  "truncation_fraction": 0.5,
+  "elite_count": 5,
+  "mutation": "segment inversion",
+  "initialisation": "random permutations, shared by all variants for a given seed",
+  "local_search": null
+}

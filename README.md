@@ -8,13 +8,15 @@ On another computer, install the dependencies with `python -m pip install -r req
 
 ## Current lab — genetic algorithms
 
-Open the main notebook and go to section 13 for the latest assignment. It compares all eight combinations of parent selection, crossover and replacement on kroA200 and kroB200. Each variant uses five seeds per instance and the same evaluation budget. The notebook displays each run's best cost, published TSPLIB BKS and percentage gap, then ranks the variants by mean gap.
+Section 13 of the main notebook compares all eight combinations of selection, crossover and replacement on kroA200, the 200-city TSPLIB instance with a best known cost of 29,368. Each variant uses three seeds (42–44), a population of 100 and the same budget of 500,000 tour evaluations per run.
 
-The 80 runs, including complete tours, are in `results_random_copy/genetic_runs.csv` and `.json`. The eight-variant ranking is in `results_random_copy/genetic_summary.csv` and `.json`. The Word report covers the earlier work through the LKH bonus. Section 13 of the notebook is the report for the genetic algorithm lab.
+Elitist selection, one-point crossover and stationary replacement ranked first by mean gap (7.09%). The best tour cost was 31,169, or 6.13% above the BKS. The Word report summarises the protocol and ranking.
+
+The 24 runs and tours are in `results_random_copy/ga_variants_runs.csv` and `.json`. The variant ranking and strategy averages are in `ga_variants_summary.csv` and `ga_variants_factor_effects.csv` (JSON copies are included). The same folder contains the experiment settings, convergence histories and comparison chart.
 
 ## Contents
 
-- `Projet_TSP_Branch_and_Bound.ipynb`: consolidated, executed notebook with the mathematical model, Branch and Bound, Nearest Neighbour, NN + 2-opt, random sampling, simulated annealing, checks and comparisons.
+- `Projet_TSP_Branch_and_Bound.ipynb`: consolidated, executed notebook with the mathematical model, Branch and Bound, Nearest Neighbour, NN + 2-opt, random sampling, simulated annealing, the LKH bonus and the genetic algorithm comparison.
 - `Rapport_Projet_TO.docx`: report on the completed work.
 - `data/istanbul`: original MATLAB files, licence and source.
 - `data/tsplib`: six complete TSPLIB instances and references.
@@ -48,4 +50,4 @@ Section 11 of `Projet_TSP_Branch_and_Bound.ipynb` runs LKH-3 through `elkai` on 
 
 ## Comparaison des essais kroA200
 
-La section 12 du notebook et la dernière section du rapport comparent les essais jusqu’au BKS et incluent un graphique de progression. Les valeurs sont aussi enregistrées dans `results_random_copy/kroA200_trial_comparison.csv` et `.json`; le graphique est `results_random_copy/kroA200_trial_progress.png`.
+La section 12 du notebook et la section du rapport sur les essais jusqu’au BKS comparent les essais jusqu’au BKS et incluent un graphique de progression. Les valeurs sont aussi enregistrées dans `results_random_copy/kroA200_trial_comparison.csv` et `.json`; le graphique est `results_random_copy/kroA200_trial_progress.png`.
